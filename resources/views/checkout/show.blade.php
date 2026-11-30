@@ -19,9 +19,6 @@
 
     <h1 class="h4 mb-3">Checkout</h1>
 
-    @if ($isDemo)
-        <div class="tk-demo-note mb-3"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>{{ config('payment.demo_labels.banner') }}</div>
-    @endif
 
     <div class="alert alert-warning d-flex flex-wrap justify-content-between align-items-center gap-2" role="status">
         <span><i class="bi bi-hourglass-split me-1" aria-hidden="true"></i>{{ $type === 'hotel' ? 'Kamar' : 'Kursi' }} Anda ditahan. Setelah Anda menekan Buat pesanan, penahanan diperpanjang sampai batas pembayaran.</span>
@@ -111,7 +108,7 @@
                             </div>
                         </fieldset>
                     @endforeach
-                    <p class="small mb-0">Biaya dihitung ulang oleh server saat pesanan dibuat. @if ($isDemo)Mode demo: tidak ada uang sungguhan yang diproses dan tidak ada data kartu yang diminta.@endif</p>
+                    <!-- <p class="small mb-0">Biaya dihitung ulang oleh server saat pesanan dibuat. @if ($isDemo)Mode demo: tidak ada uang sungguhan yang diproses dan tidak ada data kartu yang diminta.@endif</p> -->
                 </section>
 
                 <section class="tk-card p-4" aria-labelledby="sec-cancel">

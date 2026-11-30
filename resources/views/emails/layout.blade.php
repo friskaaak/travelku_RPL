@@ -16,7 +16,7 @@
                 @yield('body')
             </td></tr>
             <tr><td style="padding:16px 24px;background:#F9FAFB;border-top:1px solid #EAECF0;font-size:12px;line-height:1.5;color:#667085;">
-                Email otomatis dari {{ config('app.name') }}. Jadwal, harga, dan ketersediaan pada aplikasi ini adalah <strong>data demonstrasi</strong>, bukan informasi maskapai, kereta, atau hotel yang sebenarnya. Mohon tidak membalas email ini.
+                Email otomatis dari {{ config('app.name') }}. 
             </td></tr>
         </table>
     </td></tr>

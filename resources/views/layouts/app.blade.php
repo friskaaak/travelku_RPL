@@ -133,8 +133,7 @@
         </div>
         <hr class="my-4">
         <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small">
-            <div>&copy; {{ date('Y') }} {{ config('app.name') }}. Proyek demo lokal.</div>
-            <div>Jadwal, harga, dan ketersediaan adalah <strong>data demonstrasi</strong>, bukan informasi maskapai, kereta, atau hotel yang sebenarnya.</div>
+            <div>&copy; {{ date('Y') }} {{ config('app.name') }}. Hak Cipta @travelku.</div>
         </div>
     </div>
 </footer>

@@ -33,9 +33,9 @@
         <tr><td class="b"><strong style="font-size:13px">{{ $label }}</strong></td><td class="b right">{{ $s['brand'] }} · {{ $s['ticket_number'] }}</td></tr>
     </table>
 
-    @if ($s['is_simulated'])
+    <!-- @if ($s['is_simulated'])
         <div class="box">Tiket <strong>demonstrasi</strong> dari pembayaran simulasi. Bukan tiket resmi dan tidak dapat dipakai untuk bepergian.</div>
-    @endif
+    @endif -->
 
     <table style="margin-top:8px">
         <tr>
@@ -89,7 +89,7 @@
             <td><span class="muted">Diterbitkan</span><br>{{ $dt($s['issued_at'], 'd F Y, H:i') }} WIB</td>
         </tr>
     </table>
-    <p class="muted" style="margin-top:8px">Dokumen demonstrasi. QR berisi tautan verifikasi demo. Bukan sistem check-in resmi.</p>
+    <!-- <p class="muted" style="margin-top:8px">Dokume QR berisi tautan verifikasi demo. Bukan sistem check-in resmi.</p> -->
 
     @if (! $loop->last)<div style="page-break-after: always"></div>@endif
 @endforeach

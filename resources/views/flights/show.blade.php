@@ -28,7 +28,6 @@
             <div>
                 <h1 class="h4 mb-1">{{ $flight->origin->city }} ke {{ $flight->destination->city }}</h1>
                 <div>{{ $flight->airline->name }} · {{ $flight->flight_number }}
-                    <span class="badge text-bg-light border">Data demo</span>
                     @if ($flight->is_direct)<span class="badge" style="background:#ECFDF3;color:#067647">Langsung</span>
                     @else<span class="badge" style="background:#FFFAEB;color:#B54708">Transit</span>@endif
                 </div>

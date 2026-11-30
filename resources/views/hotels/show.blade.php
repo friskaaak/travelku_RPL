@@ -157,7 +157,7 @@
             <section class="tk-card p-4" aria-labelledby="sec-loc">
                 <h2 id="sec-loc" class="h5">Lokasi</h2>
                 <p class="mb-1"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>{{ $hotel->address }}</p>
-                <p class="small mb-2">Koordinat perkiraan area: {{ $hotel->latitude }}, {{ $hotel->longitude }}. Hotel ini fiktif untuk demonstrasi.</p>
+                <p class="small mb-2">Koordinat perkiraan area: {{ $hotel->latitude }}, {{ $hotel->longitude }}.</p>
                 <a href="https://www.google.com/maps?q={{ $hotel->latitude }},{{ $hotel->longitude }}" target="_blank" rel="noopener noreferrer" class="small">Buka area di peta <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
             </section>
         </div>

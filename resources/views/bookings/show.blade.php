@@ -91,7 +91,7 @@
                 @foreach ($booking->payments as $p)
                     <div class="small border-top py-2">
                         <code>{{ $p->invoice_number }}</code> · {{ config('payment.methods.'.$p->method_code.'.label', $p->method_code) }}<br>
-                        {{ \App\Support\Money::idr($p->amount) }} · <strong>{{ $p->status }}</strong>@if ($p->is_simulated) <span class="badge text-bg-light border">Simulasi</span>@endif
+                        {{ \App\Support\Money::idr($p->amount) }} · <strong>{{ $p->status }}</strong>@if ($p->is_simulated)@endif
                     </div>
                 @endforeach
             </div>

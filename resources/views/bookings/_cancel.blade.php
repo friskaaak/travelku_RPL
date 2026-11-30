@@ -11,7 +11,7 @@
             <dt class="col-6">Refund</dt><dd class="col-6 tk-mono">{{ $idr($booking->refund_amount) }}</dd>
         </dl>
         <p class="small mb-0">
-            @if ($booking->refund_status === 'simulated') Refund simulasi tercatat. Mode demo: tidak ada uang sungguhan yang dikembalikan.
+            @if ($booking->refund_status === 'simulated') Refund
             @elseif ($booking->refund_status === 'pending') Refund menunggu diproses admin.
             @elseif ($booking->refund_status === 'processed') Refund telah diproses admin.
             @else Tidak ada refund karena biaya pembatalan sama dengan total pembayaran.
@@ -35,7 +35,7 @@
                 <dt class="col-6">Biaya pembatalan</dt><dd class="col-6 tk-mono">{{ $idr($quote['penalty']) }}</dd>
                 <dt class="col-6">Refund</dt><dd class="col-6 tk-mono">{{ $idr($quote['refund']) }}</dd>
             </dl>
-            @if ($demo)<p class="small">Mode demo: refund hanya dicatat sebagai simulasi.</p>@endif
+            <!-- @if ($demo)<p class="small">Mode demo: refund hanya dicatat sebagai simulasi.</p>@endif -->
 
             <form method="POST" action="{{ route('bookings.cancel', $booking->booking_code) }}"
                   onsubmit="return confirm('Batalkan pesanan ini? Biaya pembatalan {{ $idr($quote['penalty']) }}, refund {{ $idr($quote['refund']) }}. Tindakan ini tidak dapat dibatalkan.')">

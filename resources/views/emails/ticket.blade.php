@@ -15,9 +15,9 @@
     @endif
 </p>
 
-@if ($isSimulated)
+<!-- @if ($isSimulated)
     <p style="margin:0 0 12px;padding:10px;background:#FFFAEB;border:1px solid #FEDF89;color:#B54708;border-radius:8px;">Dokumen ini berasal dari pembayaran <strong>simulasi</strong>. Ini tiket <strong>demonstrasi</strong>, bukan tiket resmi, dan tidak dapat dipakai untuk bepergian.</p>
-@endif
+@endif -->
 
 <h2 style="font-size:15px;color:#101828;margin:20px 0 8px;">Ringkasan pesanan</h2>
 <p style="margin:0 0 6px;"><strong style="color:#101828;">{{ $s['title'] }}</strong><br>{{ $s['subtitle'] }}</p>

@@ -36,9 +36,7 @@
         <span class="badge fs-6" style="background:{{ $sBg }};color:{{ $sFg }}">{{ $sLabel }}</span>
     </div>
 
-    @if ($payment->is_simulated)
-        <div class="tk-demo-note mb-3"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>{{ config('payment.demo_labels.banner') }}</div>
-    @endif
+    
 
     @if ($latest && $latest->id !== $payment->id && $booking->status === \App\Models\Booking::PENDING)
         <div class="alert alert-info" role="status">Ada tagihan yang lebih baru untuk pesanan ini. <a href="{{ route('payments.show', $latest->payment_reference) }}">Buka tagihan terbaru</a>.</div>
@@ -115,7 +113,7 @@
                             @csrf
                             <button type="submit" class="btn btn-outline-secondary w-100">Saya sudah membayar, periksa status</button>
                         </form>
-                        <p class="small">Status berubah otomatis setelah Midtrans mengonfirmasi pembayaran.@if (! config('payment.midtrans.is_production')) Mode sandbox: tidak ada uang sungguhan.@endif</p>
+                        <p class="small">Status berubah otomatis setelah Midtrans mengonfirmasi pembayaran.</p>
                     @endif
 
                     @if (in_array($flow, ['va', 'store', 'ewallet'], true) && $payment->payment_code)
@@ -156,7 +154,7 @@
                 {{-- ===================== SIMULASI (hanya demo + local) ===================== --}}
                 @if ($simulation)
                     <section class="tk-card p-4 mb-3" style="border-color:#FEDF89" aria-labelledby="sec-sim">
-                        <h2 id="sec-sim" class="h5"><i class="bi bi-wrench-adjustable me-1" aria-hidden="true"></i>Alat simulasi (mode demo)</h2>
+                        <h2 id="sec-sim" class="h5"><i class="bi bi-wrench-adjustable me-1" aria-hidden="true"></i>Alat simulasi</h2>
                         <p class="small">Tombol ini hanya ada di mode demo lokal. Hasilnya diproses oleh server melalui jalur yang sama dengan pembayaran sungguhan. Tidak ada uang yang bergerak.</p>
                         <div class="d-flex flex-wrap gap-2">
                             @foreach ([

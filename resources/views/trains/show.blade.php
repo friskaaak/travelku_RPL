@@ -29,7 +29,6 @@
                 <h1 class="h4 mb-1">{{ $schedule->origin->city }} ke {{ $schedule->destination->city }}</h1>
                 <div>{{ $schedule->train->name }} · {{ $schedule->train->number }}
                     <span class="badge" style="background:#EFF4FF;color:#155EEF">{{ $schedule->class }}</span>
-                    <span class="badge text-bg-light border">Data demo</span>
                 </div>
             </div>
             <div class="text-md-end small">{{ $schedule->service_date->translatedFormat('l, d F Y') }}</div>

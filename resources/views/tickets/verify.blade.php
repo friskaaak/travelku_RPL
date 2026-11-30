@@ -42,6 +42,6 @@
             </dl>
         @endif
     </div>
-    <p class="small mt-3 text-center">Halaman verifikasi demonstrasi. Bukan sistem check-in resmi maskapai, kereta, atau hotel.</p>
+    <!-- <p class="small mt-3 text-center">Halaman verifikasi demonstrasi. Bukan sistem check-in resmi maskapai, kereta, atau hotel.</p> -->
 </div>
 @endsection

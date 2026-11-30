@@ -21,9 +21,9 @@
 <p style="margin:0 0 12px;">Halo <strong style="color:#101828;">{{ $s['customer']['name'] }}</strong>,</p>
 <p style="margin:0 0 12px;">Pembayaran Anda telah terverifikasi dan pesanan <strong style="color:#101828;">{{ $booking->booking_code }}</strong> berstatus <strong>terkonfirmasi</strong>. Bukti pembayaran terlampir dalam bentuk PDF.</p>
 
-@if ($isSimulated)
+<!-- @if ($isSimulated)
     <p style="margin:0 0 12px;padding:10px;background:#FFFAEB;border:1px solid #FEDF89;color:#B54708;border-radius:8px;">Pembayaran ini <strong>simulasi (mode demo)</strong>. Tidak ada uang sungguhan yang diproses dan dokumen ini bukan bukti transaksi keuangan yang sah.</p>
-@endif
+@endif -->
 
 <h2 style="font-size:15px;color:#101828;margin:20px 0 8px;">Ringkasan pembayaran</h2>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;">

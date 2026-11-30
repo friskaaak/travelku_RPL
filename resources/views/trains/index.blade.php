@@ -18,8 +18,6 @@
         </div>
     </div>
 
-    <div class="tk-demo-note mb-3"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Kereta, jadwal, tarif, dan kursi adalah <strong>data demonstrasi</strong> dan tidak terhubung ke sistem tiket kereta api sebenarnya. Jam dalam <strong>WIB</strong>.</div>
-
     @if ($errors->any())
         <div class="alert alert-danger" role="alert"><strong>Periksa kembali pencarian Anda:</strong><ul class="mb-0">@foreach ($errors->all() as $e)<li>{{ $e }}</li>@endforeach</ul></div>
     @endif
@@ -71,7 +69,6 @@
                                 <div class="small tk-mono">{{ $s->train->number }}</div>
                                 <div class="d-flex flex-wrap gap-1 mt-2">
                                     <span class="badge tk-badge-info">{{ $s->class }}</span>
-                                    <span class="badge tk-badge-neutral">Data demo</span>
                                 </div>
                             </div>
                             <div class="col-lg-5">

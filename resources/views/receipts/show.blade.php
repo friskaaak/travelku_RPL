@@ -31,9 +31,9 @@
         <a href="{{ $ticketUrl }}" class="btn btn-primary"><i class="bi bi-ticket-perforated me-1" aria-hidden="true"></i>Lihat {{ $docName }}</a>
     </div>
 
-    @if ($pay['is_simulated'])
+    <!-- @if ($pay['is_simulated'])
         <div class="tk-demo-note mb-3"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Pembayaran ini <strong>simulasi (mode demo)</strong>. Tidak ada uang sungguhan yang diproses dan dokumen ini bukan bukti transaksi keuangan yang sah.</div>
-    @endif
+    @endif -->
 
     <article class="tk-card p-4 mb-3 tk-receipt">
         <div class="tk-doc-head d-flex flex-wrap justify-content-between align-items-start gap-2">
@@ -112,7 +112,7 @@
             <div class="d-flex justify-content-between fs-5 fw-bold text-dark"><span>Total dibayar</span><span style="color:#155EEF">{{ \App\Support\Money::idr($pay['amount']) }}</span></div>
         </div>
 
-        <p class="small mt-3 mb-0">Layanan, jadwal, harga, pajak, dan biaya pada dokumen ini adalah data demonstrasi. Dokumen ini disalin saat transaksi dan tidak berubah walau harga atau diskon di sistem diubah kemudian.</p>
+        <p class="small mt-3 mb-0">Layanan, jadwal, harga, pajak, dan biaya. Dokumen ini disalin saat transaksi dan tidak berubah walau harga atau diskon di sistem diubah kemudian.</p>
     </article>
 
     @include('documents._email-status', ['booking' => $booking])

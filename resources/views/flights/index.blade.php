@@ -21,7 +21,6 @@
         </div>
     </div>
 
-    <div class="tk-demo-note mb-3"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Maskapai, jadwal, dan harga di sini adalah <strong>data demonstrasi</strong>, bukan informasi penerbangan sebenarnya. Semua jam dalam <strong>WIB</strong>.</div>
 
     @if ($errors->any())
         <div class="alert alert-danger" role="alert"><strong>Periksa kembali pencarian Anda:</strong><ul class="mb-0">@foreach ($errors->all() as $e)<li>{{ $e }}</li>@endforeach</ul></div>
@@ -75,7 +74,6 @@
                                 <div class="small tk-mono">{{ $f->flight_number }} · {{ $input['cabin'] }}</div>
                                 <div class="d-flex flex-wrap gap-1 mt-2">
                                     <span class="badge {{ $f->is_direct ? 'tk-badge-success' : 'tk-badge-warning' }}">{{ $f->is_direct ? 'Langsung' : 'Transit' }}</span>
-                                    <span class="badge tk-badge-neutral">Data demo</span>
                                 </div>
                             </div>
                             <div class="col-lg-5">

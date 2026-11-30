@@ -30,9 +30,9 @@
         <div class="alert alert-danger" role="alert"><i class="bi bi-x-circle me-1" aria-hidden="true"></i>Pesanan ini sekarang berstatus <strong>{{ $booking->status }}</strong>. Tiket ini <strong>tidak berlaku</strong>.</div>
     @endif
 
-    @if ($s['is_simulated'])
+    <!-- @if ($s['is_simulated'])
         <div class="tk-demo-note mb-3"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Tiket <strong>demonstrasi</strong> dari pembayaran simulasi. Bukan tiket resmi dan tidak dapat dipakai untuk bepergian.</div>
-    @endif
+    @endif -->
 
     <article class="tk-card tk-ticket mb-3">
         <div class="tk-ticket-band is-{{ $type }}">
@@ -92,11 +92,11 @@
 
                 <div class="col-md-4 text-center">
                     @if ($qr)
-                        <div class="tk-ticket-qr" role="img" aria-label="Kode QR verifikasi demo">{!! $qr !!}</div>
+                        <div class="tk-ticket-qr" role="img" aria-label="Kode QR verifikasi">{!! $qr !!}</div>
                     @else
-                        <div class="small border rounded-3 p-2">QR tidak tersedia (paket QR belum terpasang). Gunakan kode di bawah.</div>
+                        <div class="small border rounded-3 p-2">QR tidak tersedia. Gunakan kode di bawah.</div>
                     @endif
-                    <div class="small mt-2">Kode verifikasi demo</div>
+                    <div class="small mt-2">Kode verifikasi</div>
                     <div class="tk-code">{{ $ticket->verification_code }}</div>
                     <a class="small no-print" href="{{ $verifyUrl }}" target="_blank" rel="noopener">Buka halaman verifikasi</a>
                 </div>
@@ -112,6 +112,6 @@
         </div>
     </article>
 
-    <p class="small">Dokumen demonstrasi. QR berisi tautan verifikasi demo yang di komputer lokal hanya bisa dibuka dari komputer ini. Bukan sistem check-in resmi.</p>
+    <!-- <p class="small">Dokumen demonstrasi. QR berisi tautan verifikasi demo yang di komputer lokal hanya bisa dibuka dari komputer ini. Bukan sistem check-in resmi.</p> -->
 </div>
 @endsection

@@ -36,9 +36,9 @@
     </tr>
 </table>
 
-@if ($pay['is_simulated'])
+<!-- @if ($pay['is_simulated'])
     <div class="box">Pembayaran ini <strong>simulasi (mode demo)</strong>. Tidak ada uang sungguhan yang diproses. Dokumen ini bukan bukti transaksi keuangan yang sah.</div>
-@endif
+@endif -->
 
 <table style="margin-top:8px">
     <tr>
@@ -102,6 +102,6 @@
     <tr class="total"><td>Total dibayar</td><td class="right">{{ $idr($pay['amount']) }}</td></tr>
 </table>
 
-<p class="muted" style="margin-top:14px">Layanan, jadwal, harga, pajak, dan biaya pada dokumen ini adalah data demonstrasi. Dokumen disalin saat transaksi dan tidak berubah walau harga atau diskon di sistem diubah kemudian.</p>
+<p class="muted" style="margin-top:14px">Layanan, jadwal, harga, pajak, dan biaya. Dokumen disalin saat transaksi dan tidak berubah walau harga atau diskon di sistem diubah kemudian.</p>
 </body>
 </html>

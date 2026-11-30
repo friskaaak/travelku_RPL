@@ -100,7 +100,6 @@
                         </dd>
                     </dl>
                 @endif
-                <p class="small mt-3 mb-0">Data jadwal dan harga adalah demonstrasi. Data tamu atau penumpang diisi pada langkah checkout.</p>
             </section>
 
             <section class="tk-card p-4" aria-labelledby="sec-cancel">
@@ -137,7 +136,7 @@
                 <div class="d-flex justify-content-between fs-5 fw-bold text-dark">
                     <span>Total</span><span style="color:#155EEF">{{ \App\Support\Money::idr($hold->total_amount) }}</span>
                 </div>
-                <p class="small mt-2">Biaya metode pembayaran ditambahkan saat Anda memilih metode bayar pada langkah checkout. Pajak adalah angka demonstrasi.</p>
+                <p class="small mt-2">Biaya metode pembayaran ditambahkan saat Anda memilih metode bayar pada langkah checkout.</p>
 
                 @if ($isActive)
                     <a href="{{ route('checkout.show', $hold->hold_code) }}" class="btn btn-primary w-100 mb-2">Lanjut ke checkout</a>
